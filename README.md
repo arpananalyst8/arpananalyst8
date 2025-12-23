@@ -14,5 +14,5 @@
 - 📈 Power BI Sales Dashboard (coming soon)
 
 ### 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/YOUR-LINK
+- LinkedIn: www.linkedin.com/in/arpan-das-785799379
 - Email: adhikaryarpan8@gmail.com
